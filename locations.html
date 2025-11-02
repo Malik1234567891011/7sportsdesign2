@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Our Locations - 7Sports</title>
+        <link rel="stylesheet" href="css/styles.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <!-- Header / Navigation -->
+        <header class="main-header" id="mainHeader">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-text">7Sports</span>
+                        </a>
+                    </div>
+                    <nav class="main-nav" id="mainNav">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="programs.html" class="nav-link">Programs</a>
+                        <a href="find-program.html" class="nav-link"
+                            >Find My Program</a
+                        >
+                        <a href="locations.html" class="nav-link active"
+                            >Locations</a
+                        >
+                        <a href="about.html" class="nav-link">About Us</a>
+                        <a href="faq.html" class="nav-link">FAQ</a>
+                    </nav>
+                    <div class="header-actions">
+                        <div class="language-toggle">
+                            <button class="lang-btn active" data-lang="en">
+                                EN
+                            </button>
+                            <span class="lang-divider">|</span>
+                            <button class="lang-btn" data-lang="fr">FR</button>
+                        </div>
+                        <button
+                            class="mobile-menu-toggle"
+                            id="mobileMenuToggle"
+                        >
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Locations Section -->
+        <section class="locations-section">
+            <div class="container">
+                <h1 class="section-title">Our Locations</h1>
+                <p class="section-subtitle">
+                    Find programs near you across the Greater Montreal area
+                </p>
+
+                <!-- Region Tabs -->
+                <div class="region-tabs">
+                    <button class="region-tab active" data-region="west-island">
+                        West Island
+                    </button>
+                    <button class="region-tab" data-region="laval">
+                        Laval
+                    </button>
+                    <button class="region-tab" data-region="south-shore">
+                        South Shore
+                    </button>
+                    <button class="region-tab" data-region="montreal">
+                        Montreal
+                    </button>
+                </div>
+
+                <!-- West Island Region -->
+                <div class="region-content active" id="west-island">
+                    <div class="location-grid">
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    West Island Community Center
+                                </h3>
+                                <p class="location-address">
+                                    123 Beaconsfield Blvd, Beaconsfield, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Multi-Sport</span>
+                                    <span class="program-tag">Camps</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=west-island"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    Pointe-Claire Sports Hub
+                                </h3>
+                                <p class="location-address">
+                                    147 Lakeshore Rd, Pointe-Claire, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Camps</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=west-island"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    DDO Recreation Center
+                                </h3>
+                                <p class="location-address">
+                                    999 DDO Blvd, Dollard-des-Ormeaux, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Dek Hockey</span>
+                                    <span class="program-tag">Multi-Sport</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=west-island"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    Kirkland Sports Complex
+                                </h3>
+                                <p class="location-address">
+                                    456 Kirkland Ave, Kirkland, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Multi-Sport</span>
+                                    <span class="program-tag">Soccer</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=west-island"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Laval Region -->
+                <div class="region-content" id="laval">
+                    <div class="location-grid">
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    Laval Sports Complex
+                                </h3>
+                                <p class="location-address">
+                                    456 Chomedey Ave, Laval, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Dek Hockey</span>
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Multi-Sport</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=laval"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">Fabreville Arena</h3>
+                                <p class="location-address">
+                                    789 Fabreville Blvd, Laval, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Dek Hockey</span>
+                                    <span class="program-tag">Camps</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=laval"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    Laval-East Community Center
+                                </h3>
+                                <p class="location-address">
+                                    321 Laval East Rd, Laval, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Multi-Sport</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=laval"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- South Shore Region -->
+                <div class="region-content" id="south-shore">
+                    <div class="location-grid">
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    South Shore Athletic Park
+                                </h3>
+                                <p class="location-address">
+                                    789 Brossard Rd, Brossard, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Multi-Sport</span>
+                                    <span class="program-tag">Camps</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=south-shore"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    Longueuil Sports Center
+                                </h3>
+                                <p class="location-address">
+                                    555 Longueuil Blvd, Longueuil, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Dek Hockey</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=south-shore"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    St-Lambert Community Center
+                                </h3>
+                                <p class="location-address">
+                                    234 St-Lambert Ave, St-Lambert, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Multi-Sport</span>
+                                    <span class="program-tag">Soccer</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=south-shore"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Montreal Region -->
+                <div class="region-content" id="montreal">
+                    <div class="location-grid">
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    Montreal Central Field
+                                </h3>
+                                <p class="location-address">
+                                    321 Montreal St, Montreal, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Dek Hockey</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=montreal"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    North Montreal Arena
+                                </h3>
+                                <p class="location-address">
+                                    555 St-Laurent Blvd, Montreal, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Dek Hockey</span>
+                                    <span class="program-tag">Multi-Sport</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=montreal"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    Verdun Community Sports
+                                </h3>
+                                <p class="location-address">
+                                    222 Verdun Ave, Verdun, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Camps</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=montreal"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="location-card">
+                            <div class="location-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="64"
+                                        height="64"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="location-info">
+                                <h3 class="location-name">
+                                    NDG Sports Complex
+                                </h3>
+                                <p class="location-address">
+                                    678 NDG Blvd, Montreal, QC
+                                </p>
+                                <div class="location-programs">
+                                    <span class="program-tag">Multi-Sport</span>
+                                    <span class="program-tag">Soccer</span>
+                                    <span class="program-tag">Camps</span>
+                                </div>
+                                <a
+                                    href="find-program.html?location=montreal"
+                                    class="btn btn-primary btn-sm"
+                                    >View Programs</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Request New Location CTA -->
+                <div class="location-cta">
+                    <div class="cta-content">
+                        <h3>Don't see your area?</h3>
+                        <p>
+                            We're always expanding! Contact us to request
+                            programs in your neighborhood.
+                        </p>
+                        <a href="about.html" class="btn btn-primary btn-large"
+                            >Contact Us</a
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Footer -->
+        <footer class="main-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4 class="footer-title">7Sports</h4>
+                        <p class="footer-text">
+                            Building skills, confidence, and lasting friendships
+                            through quality sports programs.
+                        </p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="programs.html">Programs</a></li>
+                            <li>
+                                <a href="find-program.html">Find My Program</a>
+                            </li>
+                            <li><a href="locations.html">Locations</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Contact</h4>
+                        <ul class="footer-contact">
+                            <li>📞 (514) 555-7777</li>
+                            <li>✉️ info@7sports.ca</li>
+                            <li>📍 Montreal, QC</li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Follow Us</h4>
+                        <div class="social-links">
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="Instagram"
+                            >
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <rect
+                                        x="2"
+                                        y="2"
+                                        width="20"
+                                        height="20"
+                                        rx="5"
+                                        ry="5"
+                                    ></rect>
+                                    <path
+                                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                                    ></path>
+                                    <line
+                                        x1="17.5"
+                                        y1="6.5"
+                                        x2="17.51"
+                                        y2="6.5"
+                                    ></line>
+                                </svg>
+                            </a>
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="Facebook"
+                            >
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <path
+                                        d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                                    ></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Email">
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                                    ></path>
+                                    <polyline
+                                        points="22,6 12,13 2,6"
+                                    ></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 7Sports. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Floating Help Button -->
+        <button class="floating-help-btn" id="floatingHelpBtn">
+            <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            >
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+        </button>
+
+        <!-- Help Modal -->
+        <div class="help-modal" id="helpModal">
+            <div class="help-modal-content">
+                <button class="help-modal-close" id="helpModalClose">
+                    &times;
+                </button>
+                <h3>Need Help?</h3>
+                <div class="help-options">
+                    <a href="faq.html" class="help-option">
+                        <span>View FAQ</span>
+                    </a>
+                    <a href="tel:5145557777" class="help-option">
+                        <span>Call Us: (514) 555-7777</span>
+                    </a>
+                    <a href="mailto:info@7sports.ca" class="help-option">
+                        <span>Email: info@7sports.ca</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>

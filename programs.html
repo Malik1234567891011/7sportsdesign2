@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Our Programs - 7Sports</title>
+        <link rel="stylesheet" href="css/styles.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <!-- Header / Navigation -->
+        <header class="main-header" id="mainHeader">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-text">7Sports</span>
+                        </a>
+                    </div>
+                    <nav class="main-nav" id="mainNav">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="programs.html" class="nav-link active"
+                            >Programs</a
+                        >
+                        <a href="find-program.html" class="nav-link"
+                            >Find My Program</a
+                        >
+                        <a href="locations.html" class="nav-link">Locations</a>
+                        <a href="about.html" class="nav-link">About Us</a>
+                        <a href="faq.html" class="nav-link">FAQ</a>
+                    </nav>
+                    <div class="header-actions">
+                        <div class="language-toggle">
+                            <button class="lang-btn active" data-lang="en">
+                                EN
+                            </button>
+                            <span class="lang-divider">|</span>
+                            <button class="lang-btn" data-lang="fr">FR</button>
+                        </div>
+                        <button
+                            class="mobile-menu-toggle"
+                            id="mobileMenuToggle"
+                        >
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Programs Section -->
+        <section class="programs-section">
+            <div class="container">
+                <div class="programs-hero">
+                    <h1 class="section-title">Our Programs</h1>
+                    <p class="section-subtitle">
+                        Choose the perfect program for your child's age and
+                        interests
+                    </p>
+                </div>
+
+                <div class="programs-layout">
+                    <!-- Main Programs Column -->
+                    <div class="programs-main">
+                        <!-- Soccer Program -->
+                        <div class="program-block" id="soccer">
+                            <div class="program-header">
+                                <div class="program-icon">
+                                    <svg
+                                        width="48"
+                                        height="48"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path
+                                            d="M12 2c3.87 3.13 6.24 7.45 6.24 12s-2.37 8.87-6.24 12c-3.87-3.13-6.24-7.45-6.24-12S8.13 5.13 12 2z"
+                                        ></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2 class="program-title">Soccer</h2>
+                                    <p class="program-intro">
+                                        Develop fundamental skills,
+                                        coordination, and teamwork in a fun and
+                                        supportive environment. Our soccer
+                                        programs focus on building confidence
+                                        through play and positive reinforcement.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <button
+                                class="accordion-toggle"
+                                data-target="soccer-ages"
+                            >
+                                <span>View Age Groups</span>
+                                <svg
+                                    class="accordion-icon"
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <polyline
+                                        points="6 9 12 15 18 9"
+                                    ></polyline>
+                                </svg>
+                            </button>
+
+                            <div class="accordion-content" id="soccer-ages">
+                                <div class="age-group">
+                                    <h3 class="age-title">
+                                        Ages 2-4: Tiny Kickers
+                                    </h3>
+                                    <p class="age-description">
+                                        Introduction to soccer through fun games
+                                        and activities. Focus on basic movement,
+                                        ball familiarity, and social
+                                        interaction. Parent participation
+                                        welcome.
+                                    </p>
+                                    <a
+                                        href="find-program.html?sport=soccer&age=2-4"
+                                        class="btn btn-primary btn-sm"
+                                        >Find Nearby</a
+                                    >
+                                </div>
+
+                                <div class="age-group">
+                                    <h3 class="age-title">
+                                        Ages 4-6: Little Strikers
+                                    </h3>
+                                    <p class="age-description">
+                                        Fundamental skills development with
+                                        emphasis on coordination, balance, and
+                                        basic ball control. Introduction to team
+                                        play in a supportive setting.
+                                    </p>
+                                    <a
+                                        href="find-program.html?sport=soccer&age=4-6"
+                                        class="btn btn-primary btn-sm"
+                                        >Find Nearby</a
+                                    >
+                                </div>
+
+                                <div class="age-group">
+                                    <h3 class="age-title">
+                                        Ages 7-12: Junior League
+                                    </h3>
+                                    <p class="age-description">
+                                        Progressive skill development with
+                                        tactical awareness. Small-sided games,
+                                        structured practices, and
+                                        age-appropriate competition. Building
+                                        teamwork and sportsmanship.
+                                    </p>
+                                    <a
+                                        href="find-program.html?sport=soccer&age=7-12"
+                                        class="btn btn-primary btn-sm"
+                                        >Find Nearby</a
+                                    >
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dek Hockey Program -->
+                        <div class="program-block" id="dek-hockey">
+                            <div class="program-header">
+                                <div class="program-icon">
+                                    <svg
+                                        width="48"
+                                        height="48"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M2 12h20M2 6h20M2 18h20"
+                                        ></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2 class="program-title">Dek Hockey</h2>
+                                    <p class="program-intro">
+                                        Fast-paced action without skates! Learn
+                                        stick handling, shooting, and game
+                                        strategy. Perfect for building
+                                        coordination and teamwork in a fun,
+                                        energetic environment.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <button
+                                class="accordion-toggle"
+                                data-target="hockey-ages"
+                            >
+                                <span>View Age Groups</span>
+                                <svg
+                                    class="accordion-icon"
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <polyline
+                                        points="6 9 12 15 18 9"
+                                    ></polyline>
+                                </svg>
+                            </button>
+
+                            <div class="accordion-content" id="hockey-ages">
+                                <div class="age-group">
+                                    <h3 class="age-title">
+                                        Ages 4-6: Mini Sticks
+                                    </h3>
+                                    <p class="age-description">
+                                        Introduction to dek hockey with
+                                        lightweight equipment. Focus on basic
+                                        stick handling, safe play, and having
+                                        fun. Emphasis on following directions
+                                        and teamwork.
+                                    </p>
+                                    <a
+                                        href="find-program.html?sport=dek-hockey&age=4-6"
+                                        class="btn btn-primary btn-sm"
+                                        >Find Nearby</a
+                                    >
+                                </div>
+
+                                <div class="age-group">
+                                    <h3 class="age-title">
+                                        Ages 7-12: Dek Squad
+                                    </h3>
+                                    <p class="age-description">
+                                        Progressive skill development including
+                                        shooting, passing, and game strategy.
+                                        Small-sided games and structured drills.
+                                        Building confidence and hockey IQ.
+                                    </p>
+                                    <a
+                                        href="find-program.html?sport=dek-hockey&age=7-12"
+                                        class="btn btn-primary btn-sm"
+                                        >Find Nearby</a
+                                    >
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Multi-Sport Program -->
+                        <div class="program-block" id="multi-sport">
+                            <div class="program-header">
+                                <div class="program-icon">
+                                    <svg
+                                        width="48"
+                                        height="48"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                                        ></polygon>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h2 class="program-title">Multi-Sport</h2>
+                                    <p class="program-intro">
+                                        Explore different sports and activities
+                                        in one program! Perfect for children who
+                                        want to try everything. Builds diverse
+                                        skills and helps kids discover their
+                                        passions.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <button
+                                class="accordion-toggle"
+                                data-target="multi-ages"
+                            >
+                                <span>View Age Groups</span>
+                                <svg
+                                    class="accordion-icon"
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <polyline
+                                        points="6 9 12 15 18 9"
+                                    ></polyline>
+                                </svg>
+                            </button>
+
+                            <div class="accordion-content" id="multi-ages">
+                                <div class="age-group">
+                                    <h3 class="age-title">
+                                        Ages 2-4: Little Explorers
+                                    </h3>
+                                    <p class="age-description">
+                                        Introduction to various sports and
+                                        movements through play. Focus on basic
+                                        motor skills, coordination, and fun.
+                                        Activities include soccer, running,
+                                        jumping, and basic ball games.
+                                    </p>
+                                    <a
+                                        href="find-program.html?sport=multi-sport&age=2-4"
+                                        class="btn btn-primary btn-sm"
+                                        >Find Nearby</a
+                                    >
+                                </div>
+
+                                <div class="age-group">
+                                    <h3 class="age-title">
+                                        Ages 4-6: Sport Sampler
+                                    </h3>
+                                    <p class="age-description">
+                                        Rotate through different sports each
+                                        session. Learn fundamentals of soccer,
+                                        basketball, hockey, and more. Builds
+                                        diverse athletic skills and helps
+                                        identify interests.
+                                    </p>
+                                    <a
+                                        href="find-program.html?sport=multi-sport&age=4-6"
+                                        class="btn btn-primary btn-sm"
+                                        >Find Nearby</a
+                                    >
+                                </div>
+
+                                <div class="age-group">
+                                    <h3 class="age-title">
+                                        Ages 7-12: All-Star Mix
+                                    </h3>
+                                    <p class="age-description">
+                                        Advanced multi-sport program with
+                                        structured skill development across
+                                        multiple disciplines. Combines
+                                        individual skill work with team games
+                                        and activities.
+                                    </p>
+                                    <a
+                                        href="find-program.html?sport=multi-sport&age=7-12"
+                                        class="btn btn-primary btn-sm"
+                                        >Find Nearby</a
+                                    >
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Services Sidebar -->
+                    <aside class="services-section">
+                        <h2 class="section-heading">Additional Services</h2>
+
+                        <!-- Camps -->
+                        <div class="service-block" id="camps">
+                            <div class="service-icon-lg">
+                                <svg
+                                    width="48"
+                                    height="48"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                >
+                                    <path
+                                        d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                    ></path>
+                                    <polyline
+                                        points="9 22 9 12 15 12 15 22"
+                                    ></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="service-title">
+                                Summer & Holiday Camps
+                            </h3>
+                            <p class="service-description">
+                                Full-day camps during school breaks. A mix of
+                                sports, games, activities, and friendships.
+                            </p>
+                            <ul class="service-features">
+                                <li>Ages 4-12 welcome</li>
+                                <li>Full-day programs (8 AM - 5 PM)</li>
+                                <li>Multiple sports & activities</li>
+                                <li>Snacks & lunch included</li>
+                                <li>Extended care available</li>
+                            </ul>
+                            <a
+                                href="find-program.html?sport=camps"
+                                class="btn btn-primary btn-block"
+                                >View Camps</a
+                            >
+                        </div>
+
+                        <!-- After-School -->
+                        <div class="service-block">
+                            <div class="service-icon-lg">
+                                <svg
+                                    width="48"
+                                    height="48"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                >
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline
+                                        points="12 6 12 12 16 14"
+                                    ></polyline>
+                                </svg>
+                            </div>
+                            <h3 class="service-title">After-School Programs</h3>
+                            <p class="service-description">
+                                Convenient programs right after school hours.
+                                Available at select locations.
+                            </p>
+                            <ul class="service-features">
+                                <li>Pick-up from school available</li>
+                                <li>Structured activities</li>
+                                <li>Snack provided</li>
+                                <li>Flexible schedules</li>
+                            </ul>
+                            <a
+                                href="locations.html"
+                                class="btn btn-outline btn-block"
+                                >Find Locations</a
+                            >
+                        </div>
+
+                        <!-- Daycare Integration -->
+                        <div class="service-block">
+                            <div class="service-icon-lg">
+                                <svg
+                                    width="48"
+                                    height="48"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"
+                                >
+                                    <path
+                                        d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+                                    ></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </div>
+                            <h3 class="service-title">Daycare Integration</h3>
+                            <p class="service-description">
+                                We partner with daycares to bring programs
+                                directly to your child's facility.
+                            </p>
+                            <ul class="service-features">
+                                <li>On-site programs</li>
+                                <li>Age-appropriate activities</li>
+                                <li>Coordinated scheduling</li>
+                                <li>Group rates available</li>
+                            </ul>
+                            <a
+                                href="about.html"
+                                class="btn btn-outline btn-block"
+                                >Contact Us</a
+                            >
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Footer -->
+        <footer class="main-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4 class="footer-title">7Sports</h4>
+                        <p class="footer-text">
+                            Building skills, confidence, and lasting friendships
+                            through quality sports programs.
+                        </p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="programs.html">Programs</a></li>
+                            <li>
+                                <a href="find-program.html">Find My Program</a>
+                            </li>
+                            <li><a href="locations.html">Locations</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Contact</h4>
+                        <ul class="footer-contact">
+                            <li>📞 (514) 555-7777</li>
+                            <li>✉️ info@7sports.ca</li>
+                            <li>📍 Montreal, QC</li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Follow Us</h4>
+                        <div class="social-links">
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="Instagram"
+                            >
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <rect
+                                        x="2"
+                                        y="2"
+                                        width="20"
+                                        height="20"
+                                        rx="5"
+                                        ry="5"
+                                    ></rect>
+                                    <path
+                                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                                    ></path>
+                                    <line
+                                        x1="17.5"
+                                        y1="6.5"
+                                        x2="17.51"
+                                        y2="6.5"
+                                    ></line>
+                                </svg>
+                            </a>
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="Facebook"
+                            >
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <path
+                                        d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                                    ></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Email">
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                                    ></path>
+                                    <polyline
+                                        points="22,6 12,13 2,6"
+                                    ></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 7Sports. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Floating Help Button -->
+        <button class="floating-help-btn" id="floatingHelpBtn">
+            <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            >
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+        </button>
+
+        <!-- Help Modal -->
+        <div class="help-modal" id="helpModal">
+            <div class="help-modal-content">
+                <button class="help-modal-close" id="helpModalClose">
+                    &times;
+                </button>
+                <h3>Need Help?</h3>
+                <div class="help-options">
+                    <a href="faq.html" class="help-option">
+                        <span>View FAQ</span>
+                    </a>
+                    <a href="tel:5145557777" class="help-option">
+                        <span>Call Us: (514) 555-7777</span>
+                    </a>
+                    <a href="mailto:info@7sports.ca" class="help-option">
+                        <span>Email: info@7sports.ca</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>

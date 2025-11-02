@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Find My Program - 7Sports</title>
+        <link rel="stylesheet" href="css/styles.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- Leaflet CSS -->
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+            integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+            crossorigin=""
+        />
+
+        <!-- Leaflet JavaScript -->
+        <script
+            src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""
+        ></script>
+    </head>
+    <body>
+        <!-- Header / Navigation -->
+        <header class="main-header" id="mainHeader">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-text">7Sports</span>
+                        </a>
+                    </div>
+                    <nav class="main-nav" id="mainNav">
+                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="programs.html" class="nav-link">Programs</a>
+                        <a href="find-program.html" class="nav-link active"
+                            >Find My Program</a
+                        >
+                        <a href="locations.html" class="nav-link">Locations</a>
+                        <a href="about.html" class="nav-link">About Us</a>
+                        <a href="faq.html" class="nav-link">FAQ</a>
+                    </nav>
+                    <div class="header-actions">
+                        <div class="language-toggle">
+                            <button class="lang-btn active" data-lang="en">
+                                EN
+                            </button>
+                            <span class="lang-divider">|</span>
+                            <button class="lang-btn" data-lang="fr">FR</button>
+                        </div>
+                        <button
+                            class="mobile-menu-toggle"
+                            id="mobileMenuToggle"
+                        >
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Filter Bar -->
+        <section class="filter-bar" id="filterBar">
+            <div class="container">
+                <div class="filter-form">
+                    <div class="filter-group">
+                        <label for="filterSport" class="filter-label"
+                            >Sport</label
+                        >
+                        <select id="filterSport" class="filter-select">
+                            <option value="">All Sports</option>
+                            <option value="soccer">Soccer</option>
+                            <option value="dek-hockey">Dek Hockey</option>
+                            <option value="multi-sport">Multi-Sport</option>
+                            <option value="camps">Camps</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filterAge" class="filter-label"
+                            >Age Group</label
+                        >
+                        <select id="filterAge" class="filter-select">
+                            <option value="">All Ages</option>
+                            <option value="2-4">2-4 years</option>
+                            <option value="4-6">4-6 years</option>
+                            <option value="7-12">7-12 years</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="filterDistance" class="filter-label"
+                            >Max Distance</label
+                        >
+                        <select id="filterDistance" class="filter-select">
+                            <option value="5">5 km</option>
+                            <option value="10" selected>10 km</option>
+                            <option value="20">20 km</option>
+                            <option value="50">50 km</option>
+                        </select>
+                    </div>
+                    <div class="filter-actions">
+                        <button id="searchBtn" class="btn btn-primary">
+                            Search Programs
+                        </button>
+                        <button id="resetFilters" class="btn btn-text">
+                            Reset
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map & Results Section -->
+        <section class="find-program-section">
+            <div class="container-fluid">
+                <!-- Map View -->
+                <div class="map-container">
+                    <div class="map-wrapper" id="mapWrapper">
+                        <!-- Real Interactive Leaflet Map -->
+                        <div id="map"></div>
+                        <button
+                            id="useLocationBtn"
+                            class="btn btn-sm btn-outline use-location-btn"
+                        >
+                            <svg
+                                width="16"
+                                height="16"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                            >
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polygon
+                                    points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"
+                                ></polygon>
+                            </svg>
+                            Use My Location
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Results Grid -->
+                <div class="results-container">
+                    <div class="results-header">
+                        <h2 class="results-title">Available Programs</h2>
+                        <p class="results-count" id="resultsCount">
+                            Showing 8 programs
+                        </p>
+                    </div>
+
+                    <div class="results-grid" id="resultsGrid">
+                        <!-- Program Card 1 -->
+                        <div
+                            class="program-result-card"
+                            data-sport="soccer"
+                            data-age="4-6"
+                            data-distance="3.2"
+                        >
+                            <div class="program-card-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="32"
+                                        height="32"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path
+                                            d="M12 2c3.87 3.13 6.24 7.45 6.24 12s-2.37 8.87-6.24 12c-3.87-3.13-6.24-7.45-6.24-12S8.13 5.13 12 2z"
+                                        ></path>
+                                    </svg>
+                                </div>
+                                <span class="program-badge">Soccer</span>
+                            </div>
+                            <div class="program-card-content">
+                                <h3 class="program-card-title">
+                                    Little Strikers Soccer
+                                </h3>
+                                <p class="program-card-location">
+                                    West Island Community Center
+                                </p>
+                                <div class="program-card-meta">
+                                    <span class="meta-item">Ages 4-6</span>
+                                    <span class="meta-divider">•</span>
+                                    <span class="meta-item">3.2 km away</span>
+                                </div>
+                                <div class="program-card-schedule">
+                                    <p>Saturdays, 9:00 AM - 10:30 AM</p>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-block"
+                                    >Register Now</a
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Program Card 2 -->
+                        <div
+                            class="program-result-card"
+                            data-sport="dek-hockey"
+                            data-age="7-12"
+                            data-distance="5.8"
+                        >
+                            <div class="program-card-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="32"
+                                        height="32"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M2 12h20M2 6h20M2 18h20"
+                                        ></path>
+                                    </svg>
+                                </div>
+                                <span class="program-badge badge-blue"
+                                    >Dek Hockey</span
+                                >
+                            </div>
+                            <div class="program-card-content">
+                                <h3 class="program-card-title">
+                                    Dek Squad Hockey
+                                </h3>
+                                <p class="program-card-location">
+                                    Laval Sports Complex
+                                </p>
+                                <div class="program-card-meta">
+                                    <span class="meta-item">Ages 7-12</span>
+                                    <span class="meta-divider">•</span>
+                                    <span class="meta-item">5.8 km away</span>
+                                </div>
+                                <div class="program-card-schedule">
+                                    <p>Sundays, 1:00 PM - 2:30 PM</p>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-block"
+                                    >Register Now</a
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Program Card 3 -->
+                        <div
+                            class="program-result-card"
+                            data-sport="multi-sport"
+                            data-age="2-4"
+                            data-distance="4.5"
+                        >
+                            <div class="program-card-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="32"
+                                        height="32"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                                        ></polygon>
+                                    </svg>
+                                </div>
+                                <span class="program-badge badge-purple"
+                                    >Multi-Sport</span
+                                >
+                            </div>
+                            <div class="program-card-content">
+                                <h3 class="program-card-title">
+                                    Little Explorers Multi-Sport
+                                </h3>
+                                <p class="program-card-location">
+                                    South Shore Athletic Park
+                                </p>
+                                <div class="program-card-meta">
+                                    <span class="meta-item">Ages 2-4</span>
+                                    <span class="meta-divider">•</span>
+                                    <span class="meta-item">4.5 km away</span>
+                                </div>
+                                <div class="program-card-schedule">
+                                    <p>Wednesdays, 10:00 AM - 11:00 AM</p>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-block"
+                                    >Register Now</a
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Program Card 4 -->
+                        <div
+                            class="program-result-card"
+                            data-sport="soccer"
+                            data-age="7-12"
+                            data-distance="6.2"
+                        >
+                            <div class="program-card-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="32"
+                                        height="32"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path
+                                            d="M12 2c3.87 3.13 6.24 7.45 6.24 12s-2.37 8.87-6.24 12c-3.87-3.13-6.24-7.45-6.24-12S8.13 5.13 12 2z"
+                                        ></path>
+                                    </svg>
+                                </div>
+                                <span class="program-badge">Soccer</span>
+                            </div>
+                            <div class="program-card-content">
+                                <h3 class="program-card-title">
+                                    Junior League Soccer
+                                </h3>
+                                <p class="program-card-location">
+                                    Montreal Central Field
+                                </p>
+                                <div class="program-card-meta">
+                                    <span class="meta-item">Ages 7-12</span>
+                                    <span class="meta-divider">•</span>
+                                    <span class="meta-item">6.2 km away</span>
+                                </div>
+                                <div class="program-card-schedule">
+                                    <p>Saturdays, 11:00 AM - 12:30 PM</p>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-block"
+                                    >Register Now</a
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Program Card 5 -->
+                        <div
+                            class="program-result-card"
+                            data-sport="camps"
+                            data-age="4-6"
+                            data-distance="3.8"
+                        >
+                            <div class="program-card-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="32"
+                                        height="32"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+                                        ></path>
+                                        <polyline
+                                            points="9 22 9 12 15 12 15 22"
+                                        ></polyline>
+                                    </svg>
+                                </div>
+                                <span class="program-badge badge-green"
+                                    >Summer Camp</span
+                                >
+                            </div>
+                            <div class="program-card-content">
+                                <h3 class="program-card-title">
+                                    Summer Sports Camp
+                                </h3>
+                                <p class="program-card-location">
+                                    West Island Community Center
+                                </p>
+                                <div class="program-card-meta">
+                                    <span class="meta-item">Ages 4-12</span>
+                                    <span class="meta-divider">•</span>
+                                    <span class="meta-item">3.8 km away</span>
+                                </div>
+                                <div class="program-card-schedule">
+                                    <p>Weekdays, 8:00 AM - 5:00 PM</p>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-block"
+                                    >Register Now</a
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Program Card 6 -->
+                        <div
+                            class="program-result-card"
+                            data-sport="multi-sport"
+                            data-age="4-6"
+                            data-distance="7.1"
+                        >
+                            <div class="program-card-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="32"
+                                        height="32"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                                        ></polygon>
+                                    </svg>
+                                </div>
+                                <span class="program-badge badge-purple"
+                                    >Multi-Sport</span
+                                >
+                            </div>
+                            <div class="program-card-content">
+                                <h3 class="program-card-title">
+                                    Sport Sampler Program
+                                </h3>
+                                <p class="program-card-location">
+                                    North Montreal Arena
+                                </p>
+                                <div class="program-card-meta">
+                                    <span class="meta-item">Ages 4-6</span>
+                                    <span class="meta-divider">•</span>
+                                    <span class="meta-item">7.1 km away</span>
+                                </div>
+                                <div class="program-card-schedule">
+                                    <p>Fridays, 4:00 PM - 5:30 PM</p>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-block"
+                                    >Register Now</a
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Program Card 7 -->
+                        <div
+                            class="program-result-card"
+                            data-sport="soccer"
+                            data-age="2-4"
+                            data-distance="5.3"
+                        >
+                            <div class="program-card-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="32"
+                                        height="32"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path
+                                            d="M12 2c3.87 3.13 6.24 7.45 6.24 12s-2.37 8.87-6.24 12c-3.87-3.13-6.24-7.45-6.24-12S8.13 5.13 12 2z"
+                                        ></path>
+                                    </svg>
+                                </div>
+                                <span class="program-badge">Soccer</span>
+                            </div>
+                            <div class="program-card-content">
+                                <h3 class="program-card-title">
+                                    Tiny Kickers Soccer
+                                </h3>
+                                <p class="program-card-location">
+                                    South Shore Athletic Park
+                                </p>
+                                <div class="program-card-meta">
+                                    <span class="meta-item">Ages 2-4</span>
+                                    <span class="meta-divider">•</span>
+                                    <span class="meta-item">5.3 km away</span>
+                                </div>
+                                <div class="program-card-schedule">
+                                    <p>
+                                        Tuesdays & Thursdays, 10:00 AM - 11:00
+                                        AM
+                                    </p>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-block"
+                                    >Register Now</a
+                                >
+                            </div>
+                        </div>
+
+                        <!-- Program Card 8 -->
+                        <div
+                            class="program-result-card"
+                            data-sport="dek-hockey"
+                            data-age="4-6"
+                            data-distance="8.9"
+                        >
+                            <div class="program-card-image">
+                                <div class="image-placeholder">
+                                    <svg
+                                        width="32"
+                                        height="32"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                    >
+                                        <path
+                                            d="M2 12h20M2 6h20M2 18h20"
+                                        ></path>
+                                    </svg>
+                                </div>
+                                <span class="program-badge badge-blue"
+                                    >Dek Hockey</span
+                                >
+                            </div>
+                            <div class="program-card-content">
+                                <h3 class="program-card-title">
+                                    Mini Sticks Hockey
+                                </h3>
+                                <p class="program-card-location">
+                                    Montreal Central Field
+                                </p>
+                                <div class="program-card-meta">
+                                    <span class="meta-item">Ages 4-6</span>
+                                    <span class="meta-divider">•</span>
+                                    <span class="meta-item">8.9 km away</span>
+                                </div>
+                                <div class="program-card-schedule">
+                                    <p>Saturdays, 2:00 PM - 3:30 PM</p>
+                                </div>
+                                <a href="#" class="btn btn-primary btn-block"
+                                    >Register Now</a
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <div
+                        class="no-results"
+                        id="noResults"
+                        style="display: none"
+                    >
+                        <svg
+                            width="64"
+                            height="64"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.5"
+                        >
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        <h3>No programs found</h3>
+                        <p>
+                            Try adjusting your filters or expanding your search
+                            distance.
+                        </p>
+                        <button id="clearFiltersBtn" class="btn btn-outline">
+                            Clear All Filters
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Footer -->
+        <footer class="main-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4 class="footer-title">7Sports</h4>
+                        <p class="footer-text">
+                            Building skills, confidence, and lasting friendships
+                            through quality sports programs.
+                        </p>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="programs.html">Programs</a></li>
+                            <li>
+                                <a href="find-program.html">Find My Program</a>
+                            </li>
+                            <li><a href="locations.html">Locations</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Contact</h4>
+                        <ul class="footer-contact">
+                            <li>📞 (514) 555-7777</li>
+                            <li>✉️ info@7sports.ca</li>
+                            <li>📍 Montreal, QC</li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 class="footer-title">Follow Us</h4>
+                        <div class="social-links">
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="Instagram"
+                            >
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <rect
+                                        x="2"
+                                        y="2"
+                                        width="20"
+                                        height="20"
+                                        rx="5"
+                                        ry="5"
+                                    ></rect>
+                                    <path
+                                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                                    ></path>
+                                    <line
+                                        x1="17.5"
+                                        y1="6.5"
+                                        x2="17.51"
+                                        y2="6.5"
+                                    ></line>
+                                </svg>
+                            </a>
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="Facebook"
+                            >
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <path
+                                        d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                                    ></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Email">
+                                <svg
+                                    width="24"
+                                    height="24"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                >
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                                    ></path>
+                                    <polyline
+                                        points="22,6 12,13 2,6"
+                                    ></polyline>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 7Sports. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Floating Help Button -->
+        <button class="floating-help-btn" id="floatingHelpBtn">
+            <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+            >
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+        </button>
+
+        <!-- Help Modal -->
+        <div class="help-modal" id="helpModal">
+            <div class="help-modal-content">
+                <button class="help-modal-close" id="helpModalClose">
+                    &times;
+                </button>
+                <h3>Need Help?</h3>
+                <div class="help-options">
+                    <a href="faq.html" class="help-option">
+                        <span>View FAQ</span>
+                    </a>
+                    <a href="tel:5145557777" class="help-option">
+                        <span>Call Us: (514) 555-7777</span>
+                    </a>
+                    <a href="mailto:info@7sports.ca" class="help-option">
+                        <span>Email: info@7sports.ca</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/map.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>
